@@ -1,0 +1,20 @@
+commads in os cli
+
+ls
+ls -a
+cat
+xer pt update && xer pt upgrade
+pt download-s <name pkg>
+pwd
+root
+help
+shut down
+
+features
+
+kernel crash
+bootloader
+booting
+internet driver
+download <pkg>
+keyboard driver
